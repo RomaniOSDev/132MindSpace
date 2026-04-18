@@ -3,33 +3,87 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 60;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		303AB0A52F936003003AE63D /* AppExternalLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0702F936003003AE63D /* AppExternalLink.swift */; };
+		303AB0A62F936003003AE63D /* Color+MindSpace.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0722F936003003AE63D /* Color+MindSpace.swift */; };
+		303AB0A72F936003003AE63D /* MindSpaceStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0732F936003003AE63D /* MindSpaceStyle.swift */; };
+		303AB0A82F936003003AE63D /* GratitudeCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0752F936003003AE63D /* GratitudeCategory.swift */; };
+		303AB0A92F936003003AE63D /* GratitudeChallenge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0762F936003003AE63D /* GratitudeChallenge.swift */; };
+		303AB0AA2F936003003AE63D /* GratitudeEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0772F936003003AE63D /* GratitudeEntry.swift */; };
+		303AB0AB2F936003003AE63D /* GratitudeMood.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0782F936003003AE63D /* GratitudeMood.swift */; };
+		303AB0AC2F936003003AE63D /* GratitudeQuote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0792F936003003AE63D /* GratitudeQuote.swift */; };
+		303AB0AD2F936003003AE63D /* GratitudeStat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB07A2F936003003AE63D /* GratitudeStat.swift */; };
+		303AB0AE2F936003003AE63D /* DateFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB07C2F936003003AE63D /* DateFormatting.swift */; };
+		303AB0AF2F936003003AE63D /* MindSpaceViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB07E2F936003003AE63D /* MindSpaceViewModel.swift */; };
+		303AB0B02F936003003AE63D /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0802F936003003AE63D /* CalendarView.swift */; };
+		303AB0B12F936003003AE63D /* AddChallengeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0822F936003003AE63D /* AddChallengeView.swift */; };
+		303AB0B22F936003003AE63D /* ChallengesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0832F936003003AE63D /* ChallengesView.swift */; };
+		303AB0B32F936003003AE63D /* CalendarDayCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0852F936003003AE63D /* CalendarDayCell.swift */; };
+		303AB0B42F936003003AE63D /* ChallengeCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0862F936003003AE63D /* ChallengeCard.swift */; };
+		303AB0B52F936003003AE63D /* DetailBox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0872F936003003AE63D /* DetailBox.swift */; };
+		303AB0B62F936003003AE63D /* EntryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0882F936003003AE63D /* EntryCard.swift */; };
+		303AB0B72F936003003AE63D /* MiniEntryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0892F936003003AE63D /* MiniEntryCard.swift */; };
+		303AB0B82F936003003AE63D /* StatCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB08A2F936003003AE63D /* StatCard.swift */; };
+		303AB0B92F936003003AE63D /* AddEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB08C2F936003003AE63D /* AddEntryView.swift */; };
+		303AB0BA2F936003003AE63D /* EntryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB08D2F936003003AE63D /* EntryDetailView.swift */; };
+		303AB0BB2F936003003AE63D /* EntriesFeedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB08F2F936003003AE63D /* EntriesFeedView.swift */; };
+		303AB0BC2F936003003AE63D /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0912F936003003AE63D /* HomeView.swift */; };
+		303AB0BD2F936003003AE63D /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0932F936003003AE63D /* OnboardingView.swift */; };
+		303AB0BE2F936003003AE63D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0952F936003003AE63D /* SettingsView.swift */; };
+		303AB0BF2F936003003AE63D /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0972F936003003AE63D /* StatsView.swift */; };
+		303AB0C02F936003003AE63D /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB09A2F936003003AE63D /* AppDelegate.swift */; };
+		303AB0C12F936003003AE63D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB09C2F936003003AE63D /* ContentView.swift */; };
+		303AB0C22F936003003AE63D /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0A22F936003003AE63D /* SceneDelegate.swift */; };
+		303AB0C32F936003003AE63D /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB0A32F936003003AE63D /* ViewController.swift */; };
+		303AB0C42F936003003AE63D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 303AB09B2F936003003AE63D /* Assets.xcassets */; };
+		303AB0C62F936003003AE63D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 303AB09F2F936003003AE63D /* LaunchScreen.storyboard */; };
+		303AB0C72F936003003AE63D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 303AB0A12F936003003AE63D /* Main.storyboard */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		0761D4F055FCE9F41BEFDBC7 /* Pods-132MindSpace.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-132MindSpace.release.xcconfig"; path = "Target Support Files/Pods-132MindSpace/Pods-132MindSpace.release.xcconfig"; sourceTree = "<group>"; };
+		07CB82BC9098D3FFD1DA7E46 /* Pods-132MindSpace.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-132MindSpace.debug.xcconfig"; path = "Target Support Files/Pods-132MindSpace/Pods-132MindSpace.debug.xcconfig"; sourceTree = "<group>"; };
 		302784732F8AA0F2005A3233 /* 132MindSpace.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 132MindSpace.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		303AB0702F936003003AE63D /* AppExternalLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppExternalLink.swift; sourceTree = "<group>"; };
+		303AB0722F936003003AE63D /* Color+MindSpace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+MindSpace.swift"; sourceTree = "<group>"; };
+		303AB0732F936003003AE63D /* MindSpaceStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MindSpaceStyle.swift; sourceTree = "<group>"; };
+		303AB0752F936003003AE63D /* GratitudeCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GratitudeCategory.swift; sourceTree = "<group>"; };
+		303AB0762F936003003AE63D /* GratitudeChallenge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GratitudeChallenge.swift; sourceTree = "<group>"; };
+		303AB0772F936003003AE63D /* GratitudeEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GratitudeEntry.swift; sourceTree = "<group>"; };
+		303AB0782F936003003AE63D /* GratitudeMood.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GratitudeMood.swift; sourceTree = "<group>"; };
+		303AB0792F936003003AE63D /* GratitudeQuote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GratitudeQuote.swift; sourceTree = "<group>"; };
+		303AB07A2F936003003AE63D /* GratitudeStat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GratitudeStat.swift; sourceTree = "<group>"; };
+		303AB07C2F936003003AE63D /* DateFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateFormatting.swift; sourceTree = "<group>"; };
+		303AB07E2F936003003AE63D /* MindSpaceViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MindSpaceViewModel.swift; sourceTree = "<group>"; };
+		303AB0802F936003003AE63D /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		303AB0822F936003003AE63D /* AddChallengeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddChallengeView.swift; sourceTree = "<group>"; };
+		303AB0832F936003003AE63D /* ChallengesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengesView.swift; sourceTree = "<group>"; };
+		303AB0852F936003003AE63D /* CalendarDayCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarDayCell.swift; sourceTree = "<group>"; };
+		303AB0862F936003003AE63D /* ChallengeCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengeCard.swift; sourceTree = "<group>"; };
+		303AB0872F936003003AE63D /* DetailBox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailBox.swift; sourceTree = "<group>"; };
+		303AB0882F936003003AE63D /* EntryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryCard.swift; sourceTree = "<group>"; };
+		303AB0892F936003003AE63D /* MiniEntryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniEntryCard.swift; sourceTree = "<group>"; };
+		303AB08A2F936003003AE63D /* StatCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatCard.swift; sourceTree = "<group>"; };
+		303AB08C2F936003003AE63D /* AddEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddEntryView.swift; sourceTree = "<group>"; };
+		303AB08D2F936003003AE63D /* EntryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryDetailView.swift; sourceTree = "<group>"; };
+		303AB08F2F936003003AE63D /* EntriesFeedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntriesFeedView.swift; sourceTree = "<group>"; };
+		303AB0912F936003003AE63D /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		303AB0932F936003003AE63D /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		303AB0952F936003003AE63D /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		303AB0972F936003003AE63D /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		303AB09A2F936003003AE63D /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		303AB09B2F936003003AE63D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		303AB09C2F936003003AE63D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		303AB09D2F936003003AE63D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		303AB09E2F936003003AE63D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		303AB0A02F936003003AE63D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		303AB0A22F936003003AE63D /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		303AB0A32F936003003AE63D /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		908626FCF11C29B0EAAEE108 /* Pods_132MindSpace.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_132MindSpace.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		302784852F8AA0F3005A3233 /* Exceptions for "132MindSpace" folder in "132MindSpace" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 302784722F8AA0F2005A3233 /* 132MindSpace */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		302784752F8AA0F2005A3233 /* 132MindSpace */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				302784852F8AA0F3005A3233 /* Exceptions for "132MindSpace" folder in "132MindSpace" target */,
-			);
-			path = 132MindSpace;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		302784702F8AA0F2005A3233 /* Frameworks */ = {
@@ -42,11 +96,22 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		2C2B4147D46D724628356A14 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				07CB82BC9098D3FFD1DA7E46 /* Pods-132MindSpace.debug.xcconfig */,
+				0761D4F055FCE9F41BEFDBC7 /* Pods-132MindSpace.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 		3027846A2F8AA0F2005A3233 = {
 			isa = PBXGroup;
 			children = (
-				302784752F8AA0F2005A3233 /* 132MindSpace */,
+				303AB0A42F936003003AE63D /* 132MindSpace */,
 				302784742F8AA0F2005A3233 /* Products */,
+				2C2B4147D46D724628356A14 /* Pods */,
+				D61B3FC2BBFC7CBBAE0741B9 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +123,176 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		303AB0712F936003003AE63D /* Enums */ = {
+			isa = PBXGroup;
+			children = (
+				303AB0702F936003003AE63D /* AppExternalLink.swift */,
+			);
+			path = Enums;
+			sourceTree = "<group>";
+		};
+		303AB0742F936003003AE63D /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				303AB0722F936003003AE63D /* Color+MindSpace.swift */,
+				303AB0732F936003003AE63D /* MindSpaceStyle.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		303AB07B2F936003003AE63D /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				303AB0752F936003003AE63D /* GratitudeCategory.swift */,
+				303AB0762F936003003AE63D /* GratitudeChallenge.swift */,
+				303AB0772F936003003AE63D /* GratitudeEntry.swift */,
+				303AB0782F936003003AE63D /* GratitudeMood.swift */,
+				303AB0792F936003003AE63D /* GratitudeQuote.swift */,
+				303AB07A2F936003003AE63D /* GratitudeStat.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		303AB07D2F936003003AE63D /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				303AB07C2F936003003AE63D /* DateFormatting.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		303AB07F2F936003003AE63D /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				303AB07E2F936003003AE63D /* MindSpaceViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		303AB0812F936003003AE63D /* Calendar */ = {
+			isa = PBXGroup;
+			children = (
+				303AB0802F936003003AE63D /* CalendarView.swift */,
+			);
+			path = Calendar;
+			sourceTree = "<group>";
+		};
+		303AB0842F936003003AE63D /* Challenges */ = {
+			isa = PBXGroup;
+			children = (
+				303AB0822F936003003AE63D /* AddChallengeView.swift */,
+				303AB0832F936003003AE63D /* ChallengesView.swift */,
+			);
+			path = Challenges;
+			sourceTree = "<group>";
+		};
+		303AB08B2F936003003AE63D /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				303AB0852F936003003AE63D /* CalendarDayCell.swift */,
+				303AB0862F936003003AE63D /* ChallengeCard.swift */,
+				303AB0872F936003003AE63D /* DetailBox.swift */,
+				303AB0882F936003003AE63D /* EntryCard.swift */,
+				303AB0892F936003003AE63D /* MiniEntryCard.swift */,
+				303AB08A2F936003003AE63D /* StatCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		303AB08E2F936003003AE63D /* Entry */ = {
+			isa = PBXGroup;
+			children = (
+				303AB08C2F936003003AE63D /* AddEntryView.swift */,
+				303AB08D2F936003003AE63D /* EntryDetailView.swift */,
+			);
+			path = Entry;
+			sourceTree = "<group>";
+		};
+		303AB0902F936003003AE63D /* Feed */ = {
+			isa = PBXGroup;
+			children = (
+				303AB08F2F936003003AE63D /* EntriesFeedView.swift */,
+			);
+			path = Feed;
+			sourceTree = "<group>";
+		};
+		303AB0922F936003003AE63D /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				303AB0912F936003003AE63D /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		303AB0942F936003003AE63D /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				303AB0932F936003003AE63D /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		303AB0962F936003003AE63D /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				303AB0952F936003003AE63D /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		303AB0982F936003003AE63D /* Stats */ = {
+			isa = PBXGroup;
+			children = (
+				303AB0972F936003003AE63D /* StatsView.swift */,
+			);
+			path = Stats;
+			sourceTree = "<group>";
+		};
+		303AB0992F936003003AE63D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				303AB0812F936003003AE63D /* Calendar */,
+				303AB0842F936003003AE63D /* Challenges */,
+				303AB08B2F936003003AE63D /* Components */,
+				303AB08E2F936003003AE63D /* Entry */,
+				303AB0902F936003003AE63D /* Feed */,
+				303AB0922F936003003AE63D /* Home */,
+				303AB0942F936003003AE63D /* Onboarding */,
+				303AB0962F936003003AE63D /* Settings */,
+				303AB0982F936003003AE63D /* Stats */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		303AB0A42F936003003AE63D /* 132MindSpace */ = {
+			isa = PBXGroup;
+			children = (
+				303AB0712F936003003AE63D /* Enums */,
+				303AB0742F936003003AE63D /* Extensions */,
+				303AB07B2F936003003AE63D /* Models */,
+				303AB07D2F936003003AE63D /* Utilities */,
+				303AB07F2F936003003AE63D /* ViewModels */,
+				303AB0992F936003003AE63D /* Views */,
+				303AB09A2F936003003AE63D /* AppDelegate.swift */,
+				303AB09B2F936003003AE63D /* Assets.xcassets */,
+				303AB09C2F936003003AE63D /* ContentView.swift */,
+				303AB09D2F936003003AE63D /* Info.plist */,
+				303AB09F2F936003003AE63D /* LaunchScreen.storyboard */,
+				303AB0A12F936003003AE63D /* Main.storyboard */,
+				303AB0A22F936003003AE63D /* SceneDelegate.swift */,
+				303AB0A32F936003003AE63D /* ViewController.swift */,
+			);
+			path = 132MindSpace;
+			sourceTree = "<group>";
+		};
+		D61B3FC2BBFC7CBBAE0741B9 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				908626FCF11C29B0EAAEE108 /* Pods_132MindSpace.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,6 +300,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 302784862F8AA0F3005A3233 /* Build configuration list for PBXNativeTarget "132MindSpace" */;
 			buildPhases = (
+				6EC8A61E1E162218A6692C79 /* [CP] Check Pods Manifest.lock */,
 				3027846F2F8AA0F2005A3233 /* Sources */,
 				302784702F8AA0F2005A3233 /* Frameworks */,
 				302784712F8AA0F2005A3233 /* Resources */,
@@ -73,12 +309,7 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				302784752F8AA0F2005A3233 /* 132MindSpace */,
-			);
 			name = 132MindSpace;
-			packageProductDependencies = (
-			);
 			productName = 132MindSpace;
 			productReference = 302784732F8AA0F2005A3233 /* 132MindSpace.app */;
 			productType = "com.apple.product-type.application";
@@ -99,6 +330,7 @@
 				};
 			};
 			buildConfigurationList = 3027846E2F8AA0F2005A3233 /* Build configuration list for PBXProject "132MindSpace" */;
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -106,8 +338,6 @@
 				Base,
 			);
 			mainGroup = 3027846A2F8AA0F2005A3233;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 302784742F8AA0F2005A3233 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -122,24 +352,103 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				303AB0C42F936003003AE63D /* Assets.xcassets in Resources */,
+				303AB0C62F936003003AE63D /* LaunchScreen.storyboard in Resources */,
+				303AB0C72F936003003AE63D /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		6EC8A61E1E162218A6692C79 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-132MindSpace-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		3027846F2F8AA0F2005A3233 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				303AB0A52F936003003AE63D /* AppExternalLink.swift in Sources */,
+				303AB0A62F936003003AE63D /* Color+MindSpace.swift in Sources */,
+				303AB0A72F936003003AE63D /* MindSpaceStyle.swift in Sources */,
+				303AB0A82F936003003AE63D /* GratitudeCategory.swift in Sources */,
+				303AB0A92F936003003AE63D /* GratitudeChallenge.swift in Sources */,
+				303AB0AA2F936003003AE63D /* GratitudeEntry.swift in Sources */,
+				303AB0AB2F936003003AE63D /* GratitudeMood.swift in Sources */,
+				303AB0AC2F936003003AE63D /* GratitudeQuote.swift in Sources */,
+				303AB0AD2F936003003AE63D /* GratitudeStat.swift in Sources */,
+				303AB0AE2F936003003AE63D /* DateFormatting.swift in Sources */,
+				303AB0AF2F936003003AE63D /* MindSpaceViewModel.swift in Sources */,
+				303AB0B02F936003003AE63D /* CalendarView.swift in Sources */,
+				303AB0B12F936003003AE63D /* AddChallengeView.swift in Sources */,
+				303AB0B22F936003003AE63D /* ChallengesView.swift in Sources */,
+				303AB0B32F936003003AE63D /* CalendarDayCell.swift in Sources */,
+				303AB0B42F936003003AE63D /* ChallengeCard.swift in Sources */,
+				303AB0B52F936003003AE63D /* DetailBox.swift in Sources */,
+				303AB0B62F936003003AE63D /* EntryCard.swift in Sources */,
+				303AB0B72F936003003AE63D /* MiniEntryCard.swift in Sources */,
+				303AB0B82F936003003AE63D /* StatCard.swift in Sources */,
+				303AB0B92F936003003AE63D /* AddEntryView.swift in Sources */,
+				303AB0BA2F936003003AE63D /* EntryDetailView.swift in Sources */,
+				303AB0BB2F936003003AE63D /* EntriesFeedView.swift in Sources */,
+				303AB0BC2F936003003AE63D /* HomeView.swift in Sources */,
+				303AB0BD2F936003003AE63D /* OnboardingView.swift in Sources */,
+				303AB0BE2F936003003AE63D /* SettingsView.swift in Sources */,
+				303AB0BF2F936003003AE63D /* StatsView.swift in Sources */,
+				303AB0C02F936003003AE63D /* AppDelegate.swift in Sources */,
+				303AB0C12F936003003AE63D /* ContentView.swift in Sources */,
+				303AB0C22F936003003AE63D /* SceneDelegate.swift in Sources */,
+				303AB0C32F936003003AE63D /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		303AB09F2F936003003AE63D /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				303AB09E2F936003003AE63D /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		303AB0A12F936003003AE63D /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				303AB0A02F936003003AE63D /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		302784872F8AA0F3005A3233 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 07CB82BC9098D3FFD1DA7E46 /* Pods-132MindSpace.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -147,30 +456,37 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 132MindSpace/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Grateflo MindSpace";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-32MindSpace";
+				PRODUCT_BUNDLE_IDENTIFIER = com.chr.gr9t3fl0m8ndsp3c8;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
 		302784882F8AA0F3005A3233 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0761D4F055FCE9F41BEFDBC7 /* Pods-132MindSpace.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -178,25 +494,31 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 132MindSpace/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Grateflo MindSpace";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-32MindSpace";
+				PRODUCT_BUNDLE_IDENTIFIER = com.chr.gr9t3fl0m8ndsp3c8;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};

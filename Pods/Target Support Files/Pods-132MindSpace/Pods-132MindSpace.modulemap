@@ -1,0 +1,6 @@
+framework module Pods_132MindSpace {
+  umbrella header "Pods-132MindSpace-umbrella.h"
+
+  export *
+  module * { export * }
+}
