@@ -41,6 +41,11 @@
 		303AB0C42F936003003AE63D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 303AB09B2F936003003AE63D /* Assets.xcassets */; };
 		303AB0C62F936003003AE63D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 303AB09F2F936003003AE63D /* LaunchScreen.storyboard */; };
 		303AB0C72F936003003AE63D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 303AB0A12F936003003AE63D /* Main.storyboard */; };
+		30D282DA2F9FC1E3008D5BDC /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D282D42F9FC1E3008D5BDC /* AppRouter.swift */; };
+		30D282DB2F9FC1E3008D5BDC /* PrivacyWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D282D62F9FC1E3008D5BDC /* PrivacyWebView.swift */; };
+		30D282DC2F9FC1E3008D5BDC /* SaveService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D282D72F9FC1E3008D5BDC /* SaveService.swift */; };
+		30D282DD2F9FC1E3008D5BDC /* StartMainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D282D82F9FC1E3008D5BDC /* StartMainView.swift */; };
+		30D282DE2F9FC1E3008D5BDC /* PersistenceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D282D52F9FC1E3008D5BDC /* PersistenceManager.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -82,6 +87,11 @@
 		303AB0A02F936003003AE63D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		303AB0A22F936003003AE63D /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		303AB0A32F936003003AE63D /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		30D282D42F9FC1E3008D5BDC /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		30D282D52F9FC1E3008D5BDC /* PersistenceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceManager.swift; sourceTree = "<group>"; };
+		30D282D62F9FC1E3008D5BDC /* PrivacyWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyWebView.swift; sourceTree = "<group>"; };
+		30D282D72F9FC1E3008D5BDC /* SaveService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveService.swift; sourceTree = "<group>"; };
+		30D282D82F9FC1E3008D5BDC /* StartMainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartMainView.swift; sourceTree = "<group>"; };
 		908626FCF11C29B0EAAEE108 /* Pods_132MindSpace.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_132MindSpace.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -281,8 +291,21 @@
 				303AB0A12F936003003AE63D /* Main.storyboard */,
 				303AB0A22F936003003AE63D /* SceneDelegate.swift */,
 				303AB0A32F936003003AE63D /* ViewController.swift */,
+				30D282D92F9FC1E3008D5BDC /* Router */,
 			);
 			path = 132MindSpace;
+			sourceTree = "<group>";
+		};
+		30D282D92F9FC1E3008D5BDC /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				30D282D42F9FC1E3008D5BDC /* AppRouter.swift */,
+				30D282D52F9FC1E3008D5BDC /* PersistenceManager.swift */,
+				30D282D62F9FC1E3008D5BDC /* PrivacyWebView.swift */,
+				30D282D72F9FC1E3008D5BDC /* SaveService.swift */,
+				30D282D82F9FC1E3008D5BDC /* StartMainView.swift */,
+			);
+			path = Router;
 			sourceTree = "<group>";
 		};
 		D61B3FC2BBFC7CBBAE0741B9 /* Frameworks */ = {
@@ -403,6 +426,11 @@
 				303AB0AF2F936003003AE63D /* MindSpaceViewModel.swift in Sources */,
 				303AB0B02F936003003AE63D /* CalendarView.swift in Sources */,
 				303AB0B12F936003003AE63D /* AddChallengeView.swift in Sources */,
+				30D282DA2F9FC1E3008D5BDC /* AppRouter.swift in Sources */,
+				30D282DB2F9FC1E3008D5BDC /* PrivacyWebView.swift in Sources */,
+				30D282DC2F9FC1E3008D5BDC /* SaveService.swift in Sources */,
+				30D282DD2F9FC1E3008D5BDC /* StartMainView.swift in Sources */,
+				30D282DE2F9FC1E3008D5BDC /* PersistenceManager.swift in Sources */,
 				303AB0B22F936003003AE63D /* ChallengesView.swift in Sources */,
 				303AB0B32F936003003AE63D /* CalendarDayCell.swift in Sources */,
 				303AB0B42F936003003AE63D /* ChallengeCard.swift in Sources */,
@@ -467,7 +495,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.chr.gr9t3fl0m8ndsp3c8;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -505,7 +533,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.chr.gr9t3fl0m8ndsp3c8;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
